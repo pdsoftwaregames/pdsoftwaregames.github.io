@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDSoftware Games</title>
+<meta name="description" content="Mobile games by PDSoftware Games, an independent developer from Poland.">
+<style>
+:root { --bg: #0b0e1a; --panel: #141a2e; --line: #232b48; --text: #e6e9f2; --muted: #9aa0b6; --accent: #6fa8ff; --gold: #f2c14e; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: radial-gradient(ellipse at 70% -10%, #1d2650 0%, var(--bg) 60%) fixed, var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+a:hover { color: #9cc4ff; }
+.top { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; max-width: 760px; margin: 0 auto; padding: 20px; }
+.brand { color: var(--text); font-weight: 700; letter-spacing: 1px; text-decoration: none; }
+.top nav { display: flex; gap: 20px; }
+.top nav a { color: var(--muted); text-decoration: none; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--text); }
+main { max-width: 760px; margin: 0 auto; padding: 0 20px 32px; }
+.hero { padding: 40px 0 16px; }
+h1 { font-size: 2.2em; line-height: 1.2; margin: 0 0 8px; letter-spacing: 1px; }
+h2 { font-size: 1.3em; margin: 36px 0 12px; color: var(--gold); }
+h3 { margin: 0 0 4px; }
+.hero p, .note { color: var(--muted); }
+.game { display: flex; gap: 20px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+.game img { border-radius: 22px; flex: none; }
+.game p { margin: 0; }
+footer { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9em; }
+footer p { margin: 4px 0; }
+@media (max-width: 480px) { .game { flex-direction: column; align-items: flex-start; } h1 { font-size: 1.8em; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">PDSoftware Games</a>
+  <nav><a href="./" aria-current="page">Home</a><a href="privacy-policy/">Privacy Policy</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>PDSoftware Games</h1>
+    <p>Mobile games made by an independent developer from Poland.</p>
+  </section>
+
+  <section>
+    <h2>Our games</h2>
+    <article class="game">
+      <img src="torchstar-icon.png" alt="Torchstar icon" width="96" height="96">
+      <div>
+        <h3>Torchstar</h3>
+        <p>A space strategy game: send fleets between planets, build supply routes and conquer star systems. Coming soon to Google Play for Android.</p>
+      </div>
+    </article>
+    <p class="note">Our games are free to play, with no account needed. They may offer an optional ad you can choose to watch for an in-game reward, and optional donations through Google Play. Details are in our <a href="privacy-policy/">Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p><a href="mailto:pdsoftware.games@gmail.com">pdsoftware.games@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>PDSoftware Games is the trade name of PDSoftware Piotr Dorywalski, Poland.</p>
+  <p><a href="privacy-policy/">Privacy Policy</a></p>
+</footer>
+</body>
+</html>
